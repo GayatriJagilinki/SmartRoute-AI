@@ -1,0 +1,96 @@
+index.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>SmartRoute AI</title>
+<style>
+    body {
+        font-family: Arial;
+        margin: 0;
+        background: #f4f6f9;
+    }
+    header {
+        background: #0B6E4F;
+        color: white;
+        padding: 15px;
+        text-align: center;
+        font-size: 24px;
+    }
+    .container {
+        padding: 20px;
+    }
+    .card {
+        background: white;
+        padding: 20px;
+        margin: 15px 0;
+        border-radius: 10px;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    button {
+        background: #1B4965;
+        color: white;
+        padding: 10px 15px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+    .alert {
+        color: red;
+        font-weight: bold;
+    }
+</style>
+</head>
+
+<body>
+
+<header>🚀 SmartRoute AI Dashboard</header>
+
+<div class="container">
+
+    <!-- Shipment Status -->
+    <div class="card">
+        <h2>📦 Shipment Status</h2>
+        <p>ID: SHP12345</p>
+        <p>Status: <span id="status">On Time</span></p>
+        <p>Location: Hyderabad → Vijayawada</p>
+    </div>
+
+    <!-- AI Detection -->
+    <div class="card">
+        <h2>⚠️ Disruption Detection</h2>
+        <p id="alert">No issues detected</p>
+        <button onclick="detectIssue()">Run AI Detection</button>
+    </div>
+
+    <!-- Route Optimization -->
+    <div class="card">
+        <h2>🔄 Route Optimization</h2>
+        <p id="route">Current Route: NH-65</p>
+        <button onclick="optimizeRoute()">Optimize Route</button>
+    </div>
+
+    <!-- Analytics -->
+    <div class="card">
+        <h2>📊 Analytics</h2>
+        <p>Average Delivery Time: 12 hrs</p>
+        <p>Efficiency: 92%</p>
+    </div>
+
+</div>
+
+<script>
+function detectIssue() {
+    document.getElementById("alert").innerHTML =
+        "⚠️ Traffic congestion detected! Delay expected.";
+    document.getElementById("status").innerHTML = "Delayed";
+}
+
+function optimizeRoute() {
+    document.getElementById("route").innerHTML =
+        "New Route: NH-44 (Time saved: 1.5 hrs)";
+}
+</script>
+
+</body>
+</html>
